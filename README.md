@@ -64,7 +64,7 @@ A arquitetura abaixo representa a relação entre os serviços estudados durante
 - Arquivos e objetos podem ser armazenados no Amazon S3;
 - Dados estruturados são mantidos em um banco de dados Amazon RDS.
 
-![Arquitetura AWS](images/arquitetura-final.png)
+![Arquitetura AWS](./images/arquitetura-final.png)
 
 ---
 
